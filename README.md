@@ -38,11 +38,6 @@ Développeur Web & Logiciel basé à **Antananarivo, Madagascar** 🇲🇬, pass
 
 ---
 
-### 📊 Statistiques GitHub
-
-![Stats GitHub](https://github-stats-extended.vercel.app/api?username=[TON_USERNAME_GITHUB]&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Langages](https://github-stats-extended.vercel.app/api/top-langs/?username=[TON_USERNAME_GITHUB]&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
